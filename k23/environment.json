@@ -1,0 +1,53 @@
+{
+  "gpu": "NVIDIA H100 PCIe",
+  "driver": "595.91.07",
+  "architecture": "linux/amd64",
+  "cuda_target": "sm_90",
+  "python": "3.14",
+  "packages": {
+    "vllm": "0.36.0",
+    "torch": "2.14.0+cu132",
+    "transformers": "5.27.0",
+    "triton": "3.8.0",
+    "flashinfer-python": "0.7.6.post1",
+    "nvidia-cuda-runtime": "13.2.75"
+  },
+  "kv_cache_memory_bytes_fixed": 23622320128,
+  "gpu_memory_utilization": 0.92,
+  "max_model_len": 132096,
+  "max_num_seqs": 128,
+  "max_num_batched_tokens": 8192,
+  "temperature": 0,
+  "seed": 42,
+  "enable_prefix_caching": false,
+  "docker_server": "29.7.2",
+  "dtype": "bfloat16",
+  "speculative": false,
+  "model": "google/gemma-4-26B-A4B-it",
+  "model_revision": null,
+  "tensor_parallel_size": 1,
+  "compile_mode": "VLLM_COMPILE",
+  "graphs": "FULL_AND_PIECEWISE",
+  "gpu_memory_gb": 80,
+  "pr": 75503,
+  "backport": {
+    "head": "300ecb0739044fe422e5492009f6242ebc61f520",
+    "files": {
+      "vllm/model_executor/layers/fused_moe/router/gate_linear.py": {
+        "stock": "12e8230cbd2be664037b2c1a49f414b9aeed11a63086862a6d28cf9ad6adc98c",
+        "head": "2461f9456d356f280898006e9a0e9b062ce267e61c2168866e139c301d358b39",
+        "mounted": "2461f9456d356f280898006e9a0e9b062ce267e61c2168866e139c301d358b39"
+      },
+      "vllm/model_executor/kernels/linear/cute_dsl/ll_bf16.py": {
+        "stock": "1f73a759b585c648e4c48329f62201706484a1380b0e26eb24c8884475572200",
+        "head": "b65ca881cc31afd8cf9d7edfd2f15a83dd86c840ad823318d8563bc52564e5ec",
+        "mounted": "b65ca881cc31afd8cf9d7edfd2f15a83dd86c840ad823318d8563bc52564e5ec"
+      },
+      "vllm/model_executor/warmup/kernel_warmup.py": {
+        "stock": "93db959fa9835ae1d3d76665598d508e3e04ac271abc8201c001d3ad4906cd1d",
+        "head": "7d8d6e35f007816540f9097a0b7a02bcda7afde4844638dc9f397feb383f8f12",
+        "mounted": "cff2326d9e91bd8a9694513afd51a98b67d7048715195a28ca7139e29527f773"
+      }
+    }
+  }
+}

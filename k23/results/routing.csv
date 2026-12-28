@@ -1,0 +1,4 @@
+pair,rows,top1,set8,ordered8
+stock_vs_fp64,1163340,1,5,28
+pr_vs_fp64,1163340,0,4,19
+stock_vs_pr,1163340,1,1,11

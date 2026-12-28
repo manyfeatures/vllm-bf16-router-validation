@@ -1,0 +1,25 @@
+{
+  "A": "7ac6bdd52a8df98ebb461b154887216195c33882",
+  "merge_base": "7ac6bdd52a8df98ebb461b154887216195c33882",
+  "B": "300ecb0739044fe422e5492009f6242ebc61f520",
+  "C": "8215411643d993d06e1fbcc9b0806f58b68cdfef",
+  "gpu": "H100 PCIe 80 GB SM90",
+  "physical_index": 1,
+  "driver": "595.91.07",
+  "image": "sha256:380b6a69931187a6cd7f35f5b522ea5bd11e5e2076aa68219f9f199ad7698fe9",
+  "installed_vllm": "0.36.0",
+  "torch": "2.14.0+cu132",
+  "python": "3.14.11",
+  "flashinfer": "0.7.6.post1",
+  "cutlass_dsl": "4.8.0",
+  "transformers": "5.27.0",
+  "nsys": "2026.3.1.157",
+  "ncu": "not found on PATH",
+  "source_archive_sha256": {
+    "A": "455de511980c3f24df51d9d4d07356c487023010d8783eaa51084e66fe5c5e84",
+    "B": "3255c00279a3cbbc1183cfd106e2502c1724e0a746e756cf9239bec881494477",
+    "C": "069782b9381a43d01a7f4a227c2464a7e7fb913a488d6f85150b8bd74ea29877"
+  },
+  "C_wheel_extension_sha256": "9054a619f3446eb06807ad67a58d3c8c41c3280b01f44ac13b312ea58aa38c30",
+  "binary_compatibility": "A/B use the same release binary extensions. C uses _C.abi3.so from its exact wheel."
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pt
+*.safetensors
+*.bin
+*.nsys-rep
+*.sqlite
+.env*
+*.key
+*.pem
+.venv/
+cache*/
+*.jsonl

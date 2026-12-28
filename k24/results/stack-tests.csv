@@ -1,0 +1,5 @@
+stage,module_pass,extra_pass,failures,deselected,warnings,seconds,environment
+A,16,17,0,0,3,6.79,mocked CPU
+AB,20,17,0,0,3,7.01,mocked CPU
+ABC,30,32,0,0,3,8.39,mocked CPU
+C focused on A,0,0,12,18,3,7.35,mocked CPU

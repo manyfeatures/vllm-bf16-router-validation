@@ -1,0 +1,114 @@
+English
+Write a two sentence story about an abandoned lighthouse.
+Rewrite in active voice: The letter was delivered by Nora.
+Explain the difference between affect and effect.
+Give a synonym and an antonym of reluctant.
+Describe the smell of rain without using the word rain.
+Summarize why libraries lend books.
+Compose four lines of verse about snow.
+Correct this sentence: Neither of them are ready.
+Give three examples of irregular verbs with past forms.
+Explain what makes a metaphor effective.
+Write a polite refusal to a dinner invitation.
+Finish the sentence: The clock struck twelve and
+Define ambiguity and illustrate with one sentence.
+Give an example of a paradox in everyday language.
+Write a headline for a school science fair.
+Describe a sunrise from a pilot's perspective.
+How do you use a semicolon in English?
+Turn the following into a question: The museum closes at six.
+Russian
+Объясни, почему осенью желтеют листья.
+Придумай рассказ о первой поездке на поезде.
+Что означает выражение «после дождичка в четверг»?
+Назови три слова с корнем «вод».
+Составь короткое письмо с просьбой перенести встречу.
+Исправь ошибку в предложении «Мы ложим вещи в шкаф».
+Объясни, зачем нужен дорожный светофор.
+Продолжи фразу «В тот вечер у реки было так тихо, что».
+Опиши городскую площадь зимой.
+Как приготовить чай в походе?
+Чем отличаются слова «одеть» и «надеть»?
+Предложи три названия для журнала о путешествиях.
+Почему зимой на окнах появляется иней?
+Переведи на английский «К утру ветер стих».
+Сколько падежей в русском языке? Перечисли их.
+Как работает механический будильник?
+Придумай загадку про карандаш.
+Сравни движение поезда и самолёта.
+Mathematics
+Compute 249 times 17 and show your steps.
+Solve x squared minus 7x plus 12 equals zero.
+Find the area of a circle with radius 7.
+Integrate x times exp(x) with respect to x.
+Find the sum of the first 50 odd integers.
+Differentiate sin(x squared).
+A train travels 270 km in 3 hours. How fast is it?
+Convert 17/80 to a percentage.
+Give the first six prime numbers greater than 100.
+Explain why the square root of two is irrational.
+What is the determinant of [[2,3],[5,7]]?
+Find the median of 5,4,10,7,9.
+Solve the system x+y=13 and x-y=3.
+What is 2 to the power 15?
+Compute the volume of a cube with edge length 9.
+Find the limit of sin(x)/x as x approaches zero.
+What is the probability of two heads in three fair coin tosses?
+A price falls 10% and rises 10%. What is the net change?
+Programming
+Write Python code to reverse a linked list.
+Explain the difference between Python lists and tuples.
+Implement binary search in JavaScript.
+Write a SQL query to count orders by customer.
+How does a hash table handle collisions?
+Write a Rust function that sums positive integers in a slice.
+Explain how to avoid a data race in Go.
+What is a generator in Python?
+Write a regular expression for a date in YYYY-MM-DD format.
+Compare recursion with iteration for computing factorial.
+Explain why a database needs transactions.
+Write a C function to swap two integers.
+What does the HTTP status code 304 mean?
+Write a unit test for an empty queue.
+How does a priority queue work?
+Show a minimal HTML form with an email field.
+Describe a breadth first traversal of a tree.
+Explain the difference between map and reduce.
+Reasoning
+Alice is older than Bob and Bob older than Cara. Who is youngest?
+All tulips are flowers. Some flowers are red. Are all tulips red?
+A box has 4 blue socks and 6 red socks. How many draws guarantee a pair?
+If the day after tomorrow is Friday, what is today?
+Two fathers and two sons share three apples, one each. How?
+What comes next in the pattern 2,6,12,20,30?
+A clock loses one minute every hour. How much in a week?
+Three cats catch three mice in three minutes. How long for six cats to catch six mice?
+A book is on the left of a lamp, and a cup on the right. What is between them?
+If every wug is a dax and no dax is green, can a wug be green?
+You face east, turn left twice and then right. Where are you facing?
+Can five people each shake hands with exactly three others? Explain.
+Which is heavier: a kilogram of steel or a kilogram of cotton?
+Three switches control three lamps in another room. You can enter once. What do you do?
+A runner overtakes the second place athlete. What place is the runner now?
+If a door opens only when both keys turn, is one key enough?
+Explain how to measure four liters using three and five liter jugs.
+A bag contains only white balls. Is a randomly selected ball white?
+Factual
+What is the capital of Kenya?
+Who wrote Pride and Prejudice?
+What is the largest ocean on Earth?
+Which planet has the shortest year?
+What does photosynthesis produce?
+Who painted Guernica?
+What is the chemical symbol for gold?
+Which river flows through Budapest?
+What language is primarily spoken in Brazil?
+What is the tallest mountain above sea level?
+What is the main function of red blood cells?
+When was the first human Moon landing?
+Explain how tides are related to the Moon.
+What is the currency of Japan?
+Which continent contains the Sahara?
+Who composed The Four Seasons?
+Which element has atomic number eight?
+What are the three branches of the US federal government?

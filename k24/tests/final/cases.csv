@@ -1,0 +1,49 @@
+tree,mode,arch,limit,order,compiled,cause,M,expected,actual
+parent,full,90,16,large-first,False,empty,0,no call,ll_bf16
+parent,full,90,16,large-first,True,frozen,16,ll_bf16,mm
+parent,full,100,16,large-first,False,empty,0,no call,ll_bf16
+parent,full,100,16,large-first,True,frozen,16,ll_bf16,mm
+parent,full,120,32,large-first,False,empty,0,no call,ll_bf16
+parent,full,120,32,large-first,True,frozen,32,ll_bf16,mm
+parent,full,90,16,small-first,False,empty,0,no call,ll_bf16
+parent,full,90,16,small-first,True,frozen,40,mm,ll_bf16
+parent,full,100,16,small-first,False,empty,0,no call,ll_bf16
+parent,full,100,16,small-first,True,frozen,40,mm,ll_bf16
+parent,full,120,32,small-first,False,empty,0,no call,ll_bf16
+parent,full,120,32,small-first,True,frozen,40,mm,ll_bf16
+parent,nonzero,90,16,large-first,False,pass,,,
+parent,nonzero,90,16,large-first,True,frozen,16,ll_bf16,mm
+parent,nonzero,100,16,large-first,False,pass,,,
+parent,nonzero,100,16,large-first,True,frozen,16,ll_bf16,mm
+parent,nonzero,120,32,large-first,False,pass,,,
+parent,nonzero,120,32,large-first,True,frozen,32,ll_bf16,mm
+parent,nonzero,90,16,small-first,False,pass,,,
+parent,nonzero,90,16,small-first,True,frozen,40,mm,ll_bf16
+parent,nonzero,100,16,small-first,False,pass,,,
+parent,nonzero,100,16,small-first,True,frozen,40,mm,ll_bf16
+parent,nonzero,120,32,small-first,False,pass,,,
+parent,nonzero,120,32,small-first,True,frozen,40,mm,ll_bf16
+head,full,90,16,large-first,False,pass,,,
+head,full,90,16,large-first,True,pass,,,
+head,full,100,16,large-first,False,pass,,,
+head,full,100,16,large-first,True,pass,,,
+head,full,120,32,large-first,False,pass,,,
+head,full,120,32,large-first,True,pass,,,
+head,full,90,16,small-first,False,pass,,,
+head,full,90,16,small-first,True,pass,,,
+head,full,100,16,small-first,False,pass,,,
+head,full,100,16,small-first,True,pass,,,
+head,full,120,32,small-first,False,pass,,,
+head,full,120,32,small-first,True,pass,,,
+head,nonzero,90,16,large-first,False,pass,,,
+head,nonzero,90,16,large-first,True,pass,,,
+head,nonzero,100,16,large-first,False,pass,,,
+head,nonzero,100,16,large-first,True,pass,,,
+head,nonzero,120,32,large-first,False,pass,,,
+head,nonzero,120,32,large-first,True,pass,,,
+head,nonzero,90,16,small-first,False,pass,,,
+head,nonzero,90,16,small-first,True,pass,,,
+head,nonzero,100,16,small-first,False,pass,,,
+head,nonzero,100,16,small-first,True,pass,,,
+head,nonzero,120,32,small-first,False,pass,,,
+head,nonzero,120,32,small-first,True,pass,,,

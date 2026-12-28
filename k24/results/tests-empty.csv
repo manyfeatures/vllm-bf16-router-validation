@@ -1,0 +1,37 @@
+tree,first,capability,threshold,compiled,outcome,detail
+A,large,90,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+A,large,90,16,True,fail,"AssertionError: assert ('mm', 16) == ('ll_bf16', 16)"
+A,large,100,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+A,large,100,16,True,fail,"AssertionError: assert ('mm', 16) == ('ll_bf16', 16)"
+A,large,120,32,False,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+A,large,120,32,True,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+A,small,90,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+A,small,90,16,True,fail,"AssertionError: assert ('ll_bf16', 40) == ('mm', 40)"
+A,small,100,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+A,small,100,16,True,fail,"AssertionError: assert ('ll_bf16', 40) == ('mm', 40)"
+A,small,120,32,False,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+A,small,120,32,True,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+B,large,90,16,False,pass,
+B,large,90,16,True,pass,
+B,large,100,16,False,pass,
+B,large,100,16,True,pass,
+B,large,120,32,False,pass,
+B,large,120,32,True,pass,
+B,small,90,16,False,pass,
+B,small,90,16,True,pass,
+B,small,100,16,False,pass,
+B,small,100,16,True,pass,
+B,small,120,32,False,pass,
+B,small,120,32,True,pass,
+C,large,90,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+C,large,90,16,True,fail,"AssertionError: assert ('mm', 16) == ('ll_bf16', 16)"
+C,large,100,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+C,large,100,16,True,fail,"AssertionError: assert ('mm', 16) == ('ll_bf16', 16)"
+C,large,120,32,False,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+C,large,120,32,True,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+C,small,90,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+C,small,90,16,True,fail,"AssertionError: assert ('ll_bf16', 40) == ('mm', 40)"
+C,small,100,16,False,fail,"AssertionError: assert not [('ll_bf16', 0)]"
+C,small,100,16,True,fail,"AssertionError: assert ('ll_bf16', 40) == ('mm', 40)"
+C,small,120,32,False,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
+C,small,120,32,True,fail,"AssertionError: assert ('mm', 32) == ('ll_bf16', 32)"
